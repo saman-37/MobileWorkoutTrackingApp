@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="start_bg_light">#F2F2F2</color>     <!-- whole screen -->
+    <color name="start_section_bg">#E6E6E6</color>   <!-- section cards -->
+    <color name="start_button_bg">#BDBDBD</color>    <!-- Start button -->
+    <color name="start_text_primary">#222222</color>
+    <color name="start_text_secondary">#666666</color>
+</resources>

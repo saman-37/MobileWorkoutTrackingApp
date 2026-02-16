@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:iconSpaceReserved="false">  <!-- for removing the left indent -->
+
+    <!-- for account -->
+    <PreferenceCategory android:title="Account Preferences"
+        android:layout="@layout/custom_preference_category"/>
+
+    <!-- Opens the profile screen activity -->
+    <Preference
+        android:key="pref_profile"
+        android:title="Name, Email, Class, etc."
+        android:summary="User Profile" />
+
+    <!-- This shows a toggle switch which stores true/false in SharedPreferences -->
+    <SwitchPreferenceCompat
+        android:key="pref_privacy_anonymous"
+        android:title="Privacy Setting"
+        android:summary="Posting your records anonymously"
+        android:defaultValue="false" />
+
+    <!-- for additional settings-->
+    <PreferenceCategory android:title="Additional Settings"
+        android:layout="@layout/custom_preference_category"/>
+
+    <!-- Single-choice dialog (Metric/Imperial) -->
+    <ListPreference
+        android:key="pref_units"
+        android:title="Unit Preference"
+        android:summary="Select the units"
+        android:entries="@array/unit_names"
+        android:entryValues="@array/unit_values"
+        android:defaultValue="metric" />
+
+    <!-- Opens a text input dialog -->
+    <EditTextPreference
+        android:key="pref_comments"
+        android:title="Comments"
+        android:summary="Please enter your comments" />
+
+    <!-- for misc. -->
+    <PreferenceCategory android:title="Misc."
+        android:layout="@layout/custom_preference_category"/>
+    <!-- Opens a webpage via ACTION_VIEW intent -->
+    <Preference
+        android:key="pref_webpage"
+        android:title="Webpage"
+        android:summary="https://www.wikihow.com/Have-a-Blessed-Week" />
+</PreferenceScreen>
